@@ -1,0 +1,62 @@
+/* Hero Hook Styling */
+.hero-journey {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10%;
+}
+
+.hero-journey h1 span {
+    color: var(--cyan);
+    text-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+}
+
+/* The Project Gallery (Staggered/Horizontal) */
+.horizontal-scroll-wrapper {
+    display: flex;
+    gap: 4rem;
+    padding: 100px 10%;
+    overflow-x: auto;
+    scrollbar-width: none; /* Hide for clean look */
+}
+
+.project-node {
+    min-width: 400px;
+    height: 500px;
+    border-left: 1px solid var(--cyan);
+    padding: 2rem;
+    position: relative;
+    transition: 0.4s ease;
+}
+
+.project-node:nth-child(even) {
+    margin-top: 80px; /* Staggered effect */
+    border-left-color: var(--purple);
+}
+
+.project-node:hover {
+    background: rgba(255, 255, 255, 0.03);
+    border-left-width: 4px;
+}
+
+.node-id {
+    font-size: 5rem;
+    opacity: 0.1;
+    position: absolute;
+    top: 0;
+    right: 10px;
+}
+
+/* Philosophy Quote */
+.philosophy-section {
+    padding: 150px 10%;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+blockquote {
+    font-size: 2.5rem;
+    color: var(--cyan);
+    max-width: 800px;
+    margin-bottom: 2rem;
+}

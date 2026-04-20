@@ -1,0 +1,30 @@
+:root {
+    --bg: #0A0B10;
+    --cyan: #00F0FF;
+    --purple: #7000FF;
+    --text: #E0E0E0;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'JetBrains Mono', monospace;
+    overflow-x: hidden; /* Essential for the horizontal feel */
+    margin: 0;
+}
+
+/* The "Cloud" Glow Effect */
+.glow-orb {
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(112, 0, 255, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+    top: -100px;
+    right: -100px;
+    z-index: -1;
+}
+
+h1, h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    text-transform: uppercase;
+}
